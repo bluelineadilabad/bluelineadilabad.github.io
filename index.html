@@ -22,7 +22,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="top">
-<nav class="band" style="padding-block:12px"><b>Blue Line</b><a href="#services">Services</a><a href="#check">Check a fault</a><a href="#book">Book</a></nav>
+<nav class="band" style="padding-block:12px"><b>Blue Line</b><a href="#services">Services</a><a href="#offers">Offers</a><a href="#tips">Tips</a><a href="#check">Check a fault</a><a href="#book">Book</a></nav>
 <div class="band hero"><div>
 <h1>Blue Line Refrigeration and Air Condition</h1>
 <p>Service for every type of AC, fridge, washing machine, water dispenser and other home electronics in Adilabad. The technician comes to your home, so you do not carry anything anywhere.</p>
@@ -66,13 +66,33 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 <details><summary>Washing machine will not drain</summary><p>Unplug it first. Straighten the drain hose and clean the filter if your model has one. Remove some clothes if the drum is overloaded.</p></details>
 </div></section>
 <style>
+#offers .o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:22px 0}#offers .o div{background:#ff8a4c;color:#2b1000;border-radius:14px;padding:24px}#offers .o h3{font-size:24px;line-height:1.2}#offers .o p{margin:0}
+@media(max-width:680px){#offers .o{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="offers"><h2>Offers for our customers</h2><div class="o">
+<div><h3>5 services, then 1 basic AC service free</h3><p>Take 5 paid services from us and the next basic AC cleaning service is free. We keep the count against your phone number.</p></div>
+<div><h3>20% off before summer</h3><p>Book your AC service in January or February and get 20% off the service charge, before the summer rush starts.</p></div>
+</div><p>The free service covers basic cleaning of one AC. The 20% discount is on the service charge only. Gas, spare parts and repairs are charged separately. One offer per visit.</p><a class="btn" href="#book">Book with an offer</a></section>
+<style>
+#tips ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;padding:0;margin:22px 0 0;list-style:none}#tips li{border-top:3px solid var(--blue);padding-top:12px}#tips b{display:block}
+@media(max-width:680px){#tips ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="tips"><h2>Small tips that make machines last</h2><ul>
+<li><b>AC filter</b>Clean it every two to four weeks while the AC is in daily use.</li>
+<li><b>AC temperature</b>Keep it near 24 to 26 degrees with a fan. It uses less power than 18.</li>
+<li><b>Outdoor unit</b>Keep it clear on all sides, so hot air can escape.</li>
+<li><b>Fridge</b>Leave a gap behind it and let hot food cool a little before you put it in.</li>
+<li><b>Washing machine</b>Do not overload it, and leave the lid open after washing so it dries.</li>
+<li><b>Water dispenser</b>Clean the tank and taps regularly. Switch it off before cleaning.</li>
+</ul></section>
+<style>
 .bk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px}form{display:grid;gap:14px}label{display:grid;gap:5px;font-weight:600}input,select,textarea{font:16px Lexend,system-ui,sans-serif;min-height:48px;padding:10px 12px;width:100%;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px}
 .msg{background:var(--blue);color:#fff;border-radius:14px;padding:24px;align-self:start}.msg pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.6 Lexend,system-ui,sans-serif;margin:0 0 18px}
 @media(max-width:680px){.bk{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="book"><h2>Book a visit</h2><div class="bk">
 <form id="f"><label>Your name<input id="who" maxlength="60" autocomplete="name"></label><label>Your area or village<input id="area" maxlength="80"></label>
-<label>Machine or service<select id="machine"><option>Air conditioner</option><option>Refrigerator</option><option>Washing machine</option><option>Water dispenser</option><option>Other electronics</option><option>Concealed AC pipe lining, new house</option><option>Buy a second-hand machine</option><option>Sell my old machine</option></select></label>
+<label>Machine or service<select id="machine"><option>Air conditioner</option><option>Refrigerator</option><option>Washing machine</option><option>Water dispenser</option><option>Other electronics</option><option>Concealed AC pipe lining, new house</option><option>Buy a second-hand machine</option><option>Sell my old machine</option><option>AC service with offer</option></select></label>
 <label>What do you need, or what is the problem?<textarea id="problem" rows="3" maxlength="400"></textarea></label>
 <label>Best time<select id="when"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></form>
 <div class="msg"><h3>Your message</h3><pre id="out"></pre><button class="btn" id="copy" type="button">Copy message</button> <a class="btn" id="wa" rel="noopener" hidden>Send on WhatsApp</a><p id="note" role="status" style="margin:14px 0 0"></p></div>
