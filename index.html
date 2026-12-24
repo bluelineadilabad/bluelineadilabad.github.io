@@ -22,7 +22,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="top">
-<nav class="band" style="padding-block:12px"><b>Blue Line</b><a href="#services">Services</a><a href="#offers">Offers</a><a href="#tips">Tips</a><a href="#check">Check a fault</a><a href="#book">Book</a></nav>
+<nav class="band" style="padding-block:12px"><b>Blue Line</b><a href="#services">Services</a><a href="#prices">Prices</a><a href="#offers">Offers</a><a href="#tips">Tips</a><a href="#check">Check a fault</a><a href="#book">Book</a></nav>
 <div class="band hero"><div>
 <h1>Blue Line Refrigeration and Air Condition</h1>
 <p>Service for every type of AC, fridge, washing machine, water dispenser and other home electronics in Adilabad. The technician comes to your home, so you do not carry anything anywhere.</p>
@@ -46,6 +46,21 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 <div><h3>Water dispenser and other electronics</h3><ul><li>Dispenser not cooling or not heating</li><li>Tap and water leakage</li><li>Power and switch faults</li><li>Other home electronics: ask us</li></ul></div>
 </div><div style="background:var(--ice);border-radius:14px;padding:24px;margin-top:32px"><h3>We buy and sell second-hand machines</h3><p>Looking for a used AC, fridge or washing machine? Send us the size you need and your budget, and we will tell you what is available now.</p><p style="margin:0">Selling your old one? Send us the brand, type, age and condition.</p></div></section>
 <style>
+#prices ul{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}#prices li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}#prices strong{font-size:19px;text-align:right;flex:none;max-width:48%}
+@media(max-width:680px){#prices ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="prices"><h2>Our prices</h2><p>We tell you the final price after checking the machine, before the work starts.</p><ul>
+<li><span><b>AC basic wash</b></span><strong>₹400</strong></li>
+<li><span><b>AC chemical wash</b></span><strong>₹700</strong></li>
+<li><span><b>AC gas filling</b><br>Final price depends on the gas type and quantity</span><strong>from ₹2,200</strong></li>
+<li><span><b>New AC installation</b><br>Extra pipe, wire or stand is charged separately</span><strong>from ₹800</strong></li>
+<li><span><b>AC shifting</b><br>₹2,000 with servicing</span><strong>₹1,600</strong></li>
+<li><span><b>Fridge repair</b><br>Parts are charged separately</span><strong>from ₹500</strong></li>
+<li><span><b>Washing machine repair</b><br>Parts are charged separately</span><strong>from ₹500</strong></li>
+<li><span><b>Water dispenser repair</b><br>Parts are charged separately</span><strong>from ₹500</strong></li>
+<li><span><b>Concealed AC pipe lining</b><br>Good quality pipe, rolling, wire and labour included</span><strong>₹1,800 per metre</strong></li>
+</ul></section>
+<style>
 #pipe{background:var(--blue);color:#fff}#pipe .p{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;margin:24px 0 28px}#pipe .p p{margin:0}
 @media(max-width:680px){#pipe .p{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -54,7 +69,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 <div><h3>Drain pipe</h3><p>Laid with a slope, so water flows out and does not leak into the wall.</p></div>
 <div><h3>Wiring path</h3><p>Space for the wire between the indoor and outdoor units.</p></div>
 <div><h3>Leak check</h3><p>The pipe should be tested for leaks before the wall is closed.</p></div>
-</div><a class="btn" href="#book">Ask about pipe lining</a></section>
+</div><a class="btn" href="#book">Book a visit</a></section>
 <style>
 #check{background:var(--ice)}#check .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}details{border-bottom:1px solid var(--line)}summary{min-height:56px;padding:15px 0;font-weight:600;cursor:pointer}
 @media(max-width:680px){#check .g{grid-template-columns:minmax(0,1fr)}}
@@ -66,12 +81,13 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 <details><summary>Washing machine will not drain</summary><p>Unplug it first. Straighten the drain hose and clean the filter if your model has one. Remove some clothes if the drum is overloaded.</p></details>
 </div></section>
 <style>
-#offers .o{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:22px 0}#offers .o div{background:#ff8a4c;color:#2b1000;border-radius:14px;padding:24px}#offers .o h3{font-size:24px;line-height:1.2}#offers .o p{margin:0}
+#offers .o{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:22px 0}#offers .o div{background:#ff8a4c;color:#2b1000;border-radius:14px;padding:24px}#offers .o h3{font-size:24px;line-height:1.2}#offers .o p{margin:0}
 @media(max-width:680px){#offers .o{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="offers"><h2>Offers for our customers</h2><div class="o">
 <div><h3>5 services, then 1 basic AC service free</h3><p>Take 5 paid services from us and the next basic AC cleaning service is free. We keep the count against your phone number.</p></div>
 <div><h3>20% off before summer</h3><p>Book your AC service in January or February and get 20% off the service charge, before the summer rush starts.</p></div>
+<div><h3>Bring a friend, both save ₹50</h3><p>When a new customer you sent takes a paid service, you both get ₹50 off. The new customer gives us your phone number while booking.</p></div>
 </div><p>The free service covers basic cleaning of one AC. The 20% discount is on the service charge only. Gas, spare parts and repairs are charged separately. One offer per visit.</p><a class="btn" href="#book">Book with an offer</a></section>
 <style>
 #tips ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;padding:0;margin:22px 0 0;list-style:none}#tips li{border-top:3px solid var(--blue);padding-top:12px}#tips b{display:block}
@@ -94,16 +110,21 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding-block:12
 <form id="f"><label>Your name<input id="who" maxlength="60" autocomplete="name"></label><label>Your area or village<input id="area" maxlength="80"></label>
 <label>Machine or service<select id="machine"><option>Air conditioner</option><option>Refrigerator</option><option>Washing machine</option><option>Water dispenser</option><option>Other electronics</option><option>Concealed AC pipe lining, new house</option><option>Buy a second-hand machine</option><option>Sell my old machine</option><option>AC service with offer</option></select></label>
 <label>What do you need, or what is the problem?<textarea id="problem" rows="3" maxlength="400"></textarea></label>
+<label>Did a friend send you? Their phone number (optional)<input id="friend" inputmode="tel" maxlength="20"></label>
 <label>Best time<select id="when"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></form>
 <div class="msg"><h3>Your message</h3><pre id="out"></pre><button class="btn" id="copy" type="button">Copy message</button> <a class="btn" id="wa" rel="noopener" hidden>Send on WhatsApp</a><p id="note" role="status" style="margin:14px 0 0"></p></div>
 </div></section></main>
-<footer class="band" style="background:#063f96;color:#fff;padding-block:28px"><b>Blue Line Refrigeration and Air Condition</b><br>Home service in Adilabad, Telangana<br><a id="ph" href="tel:+918977735014">Phone and WhatsApp: +91 89777 35014</a><br><a href="tel:+919542345810">Other phone: +91 95423 45810</a></footer>
+<style>
+.ask{position:fixed;right:16px;bottom:16px;z-index:5;display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 8px;border-radius:26px;background:#0b7a43;color:#fff;font-weight:600;text-decoration:none;box-shadow:0 4px 14px #0006}.ask i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#0b7a43;font:700 22px Lexend,system-ui,sans-serif}
+</style>
+<a class="ask" rel="noopener" target="_blank" href="https://wa.me/918977735014?text=Hello%20Blue%20Line%2C%20I%20have%20a%20question."><i aria-hidden="true">?</i>Ask us</a>
+<footer class="band" style="background:#063f96;color:#fff;padding-top:28px;padding-bottom:88px"><b>Blue Line Refrigeration and Air Condition</b><br>Home service in Adilabad, Telangana<br><a id="ph" href="tel:+918977735014">Phone and WhatsApp: +91 89777 35014</a><br><a href="tel:+919542345810">Other phone: +91 95423 45810</a></footer>
 <script>
 {
 // Business phone with country code, digits only, for example "91" followed by the number.
 const PHONE="918977735014";
 const $=i=>document.getElementById(i);
-const text=()=>`Hello Blue Line, I need your help.\nName: ${$('who').value||'-'}\nArea: ${$('area').value||'-'}\nService: ${$('machine').value}\nDetails: ${$('problem').value||'-'}\nBest time: ${$('when').value}`;
+const text=()=>`Hello Blue Line, I need your help.\nName: ${$('who').value||'-'}\nArea: ${$('area').value||'-'}\nService: ${$('machine').value}\nDetails: ${$('problem').value||'-'}\nBest time: ${$('when').value}`+($('friend').value?`\nSent by: ${$('friend').value}`:'');
 const draw=()=>{$('out').textContent=text();if(PHONE)$('wa').href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(text())};
 $('f').addEventListener('input',draw);$('f').addEventListener('change',draw);$('f').addEventListener('submit',e=>e.preventDefault());
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text());$('note').textContent='Message copied.'}catch{$('note').textContent='Copy did not work. Select the text above and copy it.'}});
